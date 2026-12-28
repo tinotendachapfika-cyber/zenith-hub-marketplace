@@ -49,3 +49,50 @@
 .report-response{padding:10px 12px;background:#f1f6fc;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere}
 .report-text{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:600px){.report-toolbar{align-items:stretch;flex-direction:column}.report-actions .btn{flex:1}.report-review-card{padding:12px}}
+
+/* Owner analytics */
+.analytics-page{display:flex;flex-direction:column;gap:18px;min-width:0}
+.analytics-header,.analytics-period{margin-bottom:0;flex-wrap:wrap;gap:12px}
+.analytics-header h3,.analytics-period h3{margin:0 0 5px}
+.analytics-header p,.analytics-period p{margin:0}
+.analytics-actions{display:flex;flex-wrap:wrap;gap:8px}
+.analytics-timestamp{font-size:12px;color:#66758a;margin:0}
+.analytics-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.analytics-kpi{background:#fff;border:1px solid #dfe7f0;border-radius:13px;padding:18px;min-width:0;display:flex;flex-direction:column;gap:12px}
+.analytics-kpi-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;font-size:13px;font-weight:700;color:#52647b}
+.analytics-kpi-icon{flex:0 0 34px;height:34px;border-radius:9px;display:grid;place-items:center;background:#e9f1fc;color:#1554a5}
+.analytics-kpi strong{font:800 clamp(23px,2.8vw,32px)/1.2 Manrope,system-ui;letter-spacing:-.5px;color:#14365f;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.analytics-kpi small{color:#64748b;font-size:12px;line-height:1.4;margin-top:auto}
+.analytics-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.analytics-grid .panel,.analytics-table-panel{min-width:0;margin:0}
+.analytics-trend h3,.analytics-breakdown h3,.analytics-table-panel h3{margin:0 0 8px}
+.analytics-trend>p{font-size:12px;margin:0 0 18px}
+.analytics-period label{display:flex;align-items:center;gap:8px;color:#52647b;font-size:13px;font-weight:700}
+.analytics-period select{border:1px solid #d8e0ea;background:#fff;color:#23354d;padding:10px 12px;border-radius:8px}
+.analytics-bars{display:flex;flex-direction:column;gap:14px}
+.analytics-bar-row{display:grid;grid-template-columns:58px minmax(0,1fr) minmax(76px,auto);gap:12px;align-items:center;font-size:12px}
+.analytics-month{color:#5c6c82;white-space:nowrap}
+.analytics-bar-track{height:14px;border-radius:4px;background:#edf1f6;overflow:hidden}
+.analytics-bar-fill{height:100%;border-radius:4px;min-width:0;transition:width .25s ease}
+.analytics-blue{background:#2363a9}.analytics-green{background:#27845e}
+.analytics-bar-value{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color:#24364b}
+.analytics-chart-note{margin:15px 0 0!important}
+.analytics-table-scroll{overflow-x:auto}
+.analytics-table{border-collapse:collapse;width:100%;min-width:635px;font-size:13px;font-variant-numeric:tabular-nums}
+.analytics-table th,.analytics-table td{padding:11px 12px;border-bottom:1px solid #e6edf4;text-align:right;white-space:nowrap}
+.analytics-table thead th{background:#edf2f9;color:#415672;font-size:12px;font-weight:700}
+.analytics-table th:first-child{text-align:left}
+.analytics-table tbody th{font-weight:600;color:#33506e}
+.analytics-table tbody tr:last-child>*{border-bottom:0}
+.analytics-breakdown dl{margin:0}
+.analytics-metric-line{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:11px 0;border-bottom:1px solid #e6edf4;font-size:13px}
+.analytics-metric-line:last-child{border:0}
+.analytics-metric-line dt{color:#596b81;line-height:1.4}
+.analytics-metric-line dd{margin:0;color:#20354e;font-weight:700;text-align:right;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.analytics-method{background:#edf3fa;border:1px solid #dce5f0;border-radius:12px;padding:16px 20px;color:#465c75;font-size:12px;line-height:1.6}
+.analytics-method h4{margin:0;color:#253e58;font-size:14px}
+.analytics-method ul{padding-left:18px;margin:8px 0 0}
+.analytics-method li+li{margin-top:4px}
+@media(max-width:1000px){.analytics-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.analytics-grid{grid-template-columns:minmax(0,1fr)}.analytics-header .analytics-actions{width:100%}.analytics-period label{flex-wrap:wrap}}
+@media(max-width:420px){.analytics-kpis{gap:8px}.analytics-kpi{padding:12px;gap:8px}.analytics-kpi-icon{display:none}.analytics-kpi-top{font-size:12px}.analytics-kpi strong{font-size:23px}.analytics-bar-row{grid-template-columns:50px minmax(0,1fr) minmax(63px,auto);gap:8px}}
