@@ -14,3 +14,17 @@
 
 /* Buyer enquiries and seller inbox */
 .enquiry-box{margin:18px 0;padding:16px;border:1px solid #dce6f1;border-radius:11px;background:#f8fbff}.enquiry-box h3{font:700 16px Manrope;margin:0 0 6px;color:#1f2d3d}.enquiry-box>p{font-size:12px;line-height:1.5;margin:0 0 13px}.enquiry-row{padding:14px 0;border-top:1px solid #edf1f5}.enquiry-row p{margin:7px 0;color:#44566b;white-space:pre-wrap}.enquiry-row small{display:block;color:#7b899a;font-size:11px;margin-bottom:10px}.enquiry-row .btn{font-size:12px;padding:8px 12px;text-decoration:none}
+
+/* Notifications centre */
+.nav-count{display:inline-flex;align-items:center;justify-content:center;min-width:19px;height:19px;padding:0 5px;border-radius:999px;background:#d92d20;color:#fff;font-size:11px;font-weight:800;line-height:1}
+.notifications-page{max-width:1000px;min-height:55vh}
+.notification-card{display:flex;align-items:flex-start;gap:14px;padding:18px;margin:12px 0;border:1px solid var(--line,#e5e7eb);border-radius:14px;background:#fff}
+.notification-card.is-unread{border-color:#b8d4f4;background:#f7fbff}
+.notification-icon{width:40px;height:40px;flex:0 0 40px;border-radius:12px;display:grid;place-items:center;background:#eaf2ff;color:#175cd3}
+.notification-content{flex:1;min-width:0}
+.notification-content p{margin:6px 0;color:#475467;line-height:1.5}
+.notification-content small{color:#667085}
+.notification-title-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.unread-dot{font-size:11px;font-weight:700;color:#175cd3;background:#dbeafe;padding:3px 8px;border-radius:999px}
+.notification-read{white-space:nowrap}
+@media(max-width:640px){.notification-card{flex-wrap:wrap;padding:14px}.notification-content{flex-basis:calc(100% - 56px)}.notification-read{margin-left:54px}}
