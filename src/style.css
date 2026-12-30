@@ -131,3 +131,62 @@
 .gallery-page{border:1px solid #d8e1ec;background:#fff;color:#38546e;border-radius:6px;min-width:32px;height:32px;font-weight:700;font-size:12px}
 .gallery-page.selected{background:#1554a5;color:#fff;border-color:#1554a5}
 @media(max-width:420px){.photo-previews{grid-template-columns:repeat(2,minmax(0,1fr))}.photo-picker{padding:11px}}
+
+/* Subscription lifecycle and owner monitoring */
+.membership-summary{padding:15px;border:1px solid #dce5f0;border-radius:12px;background:#f8fafc;display:flex;flex-direction:column;gap:12px}
+.membership-summary-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.membership-summary-top .muted{font-size:12px}
+.membership-countdown{font:800 clamp(24px,4vw,33px)/1.25 Manrope,sans-serif;letter-spacing:-.5px;color:#183c6c;margin:6px 0}
+.membership-badge{display:inline-flex;border-radius:20px;white-space:nowrap;align-items:center;padding:5px 10px;font-size:11px;font-weight:700;color:#4a5d73;background:#e8edf4}
+.membership-active{color:#17663c;background:#e1f4e9}.membership-expiring{color:#865900;background:#fff0d5}.membership-expired{color:#9b2c21;background:#fceae8}.membership-restricted{color:#9b2c21;background:#fceae8}.membership-inactive{color:#556578;background:#e7ecf2}
+.membership-expiry{border-top:1px solid #e1e8f0;padding-top:11px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;color:#54677e;flex-wrap:wrap}.membership-expiry b{color:#334155}
+.membership-warning{display:flex;align-items:flex-start;gap:7px;background:#fff2d9;color:#795300;font-size:12px;line-height:1.5;border-radius:8px;padding:9px 11px;margin:0}.membership-warning svg{flex-shrink:0;margin-top:1px}
+.membership-pending,.membership-payment-note{font-size:12px!important;line-height:1.5;margin:0}
+.membership-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.membership-actions .btn{font-size:12px;padding:10px 13px}
+.membership-summary>small:last-child{font-size:11px;line-height:1.4}
+.subscription-owner{display:flex;flex-direction:column;gap:16px}
+.subscription-owner-head{flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:0}
+.subscription-owner-head h3{margin:0 0 5px}.subscription-owner-head p{margin:0}
+.subscription-summary-strip{display:flex;flex-wrap:wrap;gap:12px 24px;margin:0;font-size:13px;color:#53677e}
+.subscription-summary-strip b{font-weight:800;color:#183c6c;margin-left:4px;font-variant-numeric:tabular-nums}
+.subscription-result{background:#e4f5ea;border:1px solid #c9e7d4;color:#236642;border-radius:9px;padding:10px 13px;margin:0;font-size:13px;line-height:1.5}
+.subscription-filter{display:flex;gap:8px;align-items:center;font-size:12px;font-weight:700;color:#54677e}
+.subscription-filter select{border:1px solid #d8e0ea;background:#fff;border-radius:8px;padding:9px;color:#334155}
+.subscription-table{margin-top:14px;min-width:720px}
+.subscription-table th,.subscription-table td{text-align:left;vertical-align:middle}
+.subscription-table td:nth-last-child(-n+2),.subscription-table th:nth-last-child(-n+2){text-align:right}
+.subscription-table .subscription-member{display:block;max-width:220px;overflow:hidden;text-overflow:ellipsis;font-weight:700}
+.subscription-table th small{display:block;font-weight:400;max-width:220px;text-overflow:ellipsis;overflow:hidden;margin-top:4px}
+.subscription-pagination{display:flex;gap:8px;align-items:center;justify-content:flex-end;flex-wrap:wrap;padding-top:15px}
+.subscription-pagination .muted{font-size:12px;margin-right:auto}
+@media(max-width:560px){.membership-actions .btn{flex:1}.subscription-owner-head>.membership-actions{width:100%}.subscription-filter{flex-wrap:wrap}}
+
+/* 012A — isolated owner Paynow test facility */
+.paynow-test-page{display:grid;gap:18px}
+.paynow-test-page .panel{min-width:0}
+.paynow-sandbox-banner{display:flex;align-items:flex-start;gap:12px;background:#fff8e8;border:1px solid #efd49a;border-radius:12px;color:#79510d;padding:14px;margin:12px 0 18px}
+.paynow-sandbox-banner svg{flex-shrink:0}
+.paynow-sandbox-banner p{margin:5px 0 0;font-size:13px;line-height:1.5}
+.paynow-test-form{max-width:520px}
+.paynow-test-form input[readonly]{background:#f5f7fa;color:#334155}
+.paynow-transaction{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;padding:15px 0;border-top:1px solid #e5e7eb}
+.paynow-transaction-info{display:grid;justify-items:start;gap:5px;min-width:0}
+.paynow-state{font-size:12px;font-weight:650;background:#f0f3f7;color:#48566c;padding:4px 9px;border-radius:6px}
+.paynow-paid{background:#e6f8ed;color:#166638}
+.paynow-reference{overflow-wrap:anywhere}
+.paynow-transaction-actions{display:flex;flex-wrap:wrap;gap:7px;justify-content:flex-end;flex-shrink:0}
+@media(max-width:620px){.paynow-transaction{flex-direction:column}.paynow-transaction-actions{justify-content:flex-start;flex-shrink:1}.paynow-test-page .section-head{flex-wrap:wrap}}
+
+/* 012B: secure customer payment and owner checkout review */
+.customer-paynow{padding:16px;border:1px solid #d8e2ee;border-radius:13px;background:#f9fbfe;margin:18px 0}
+.admin-page .customer-paynow{padding:22px;background:#fff}
+.paynow-customer-header{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+.paynow-customer-header>svg{color:#2259a6;margin-top:4px;flex-shrink:0}
+.paynow-customer-header h3{margin:0 0 5px}
+.paynow-customer-header p{margin:0;font-size:13px}
+.customer-paynow input[readonly]{background:#edf2f7;color:#344054}
+.customer-paynow .section-head{margin:16px 0 9px;gap:10px;flex-wrap:wrap}
+.customer-paynow .paynow-transaction-actions{flex-shrink:1}
+.customer-paynow .paynow-transaction{flex-wrap:wrap}
+.customer-paynow .paynow-transaction-info>p{margin:2px 0;font-size:13px}
